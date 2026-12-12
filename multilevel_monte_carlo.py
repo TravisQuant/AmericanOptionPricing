@@ -1,6 +1,4 @@
-# AI adaptation of course Brownian_Bridge_simulation/Multi_Level_Monte_Carlo.m.
-# Uses nested fine/coarse Brownian increments with independent samples per level,
-# rather than the source's reused bridge paths. Includes S0 in the average as in source.
+
 import numpy as np
 
 
