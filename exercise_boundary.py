@@ -1,4 +1,4 @@
-# AI-created visualization runner for the adapted American put solver.
+
 from pathlib import Path
 import matplotlib.pyplot as plt
 from american_put import american_put
