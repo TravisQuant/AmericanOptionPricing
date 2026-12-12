@@ -1,4 +1,4 @@
-# AI adaptation of course MATLAB binomial_model_hedging_and_pricing_American.m.
+
 import numpy as np
 
 
