@@ -1,5 +1,4 @@
-# AI adaptation of course check_American_options_Black_Scholes.py.
-# Uses the American exercise payoff at S=0 and returns the projected value.
+
 import numpy as np
 
 
